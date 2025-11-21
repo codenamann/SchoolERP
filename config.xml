@@ -3,7 +3,7 @@
   <dontWrapJar>false</dontWrapJar>
   <headerType>gui</headerType>
   <jar>D:\Workspace\Java Programs\StudentManagementSystem\StudentManagement.jar</jar>
-  <outfile>D:\Chrome Downloads\StudentManagementSystem.exe</outfile>
+  <outfile>D:\Chrome Downloads\StudentERP.exe</outfile>
   <errTitle></errTitle>
   <cmdLine></cmdLine>
   <chdir>.</chdir>
@@ -13,7 +13,7 @@
   <stayAlive>false</stayAlive>
   <restartOnCrash>false</restartOnCrash>
   <manifest></manifest>
-  <icon>D:\Chrome Downloads\student.ico</icon>
+  <icon></icon>
   <classPath>
     <mainClass>ui.MainFrame</mainClass>
     <cp>lib/flatlaf-3.6.2.jar</cp>
